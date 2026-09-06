@@ -1,19 +1,36 @@
-# Aarti S Ravikumar
+# Meet the Maker: Aarti S. Ravikumar 👩‍💻
 
-This page exists to foreground [Aarti S Ravikumar](https://ai-aarti.com) as the author and public identity behind [PSAT Master](https://aartisr.github.io/psat-master/) and the [psat-master repository](https://github.com/aartisr/psat-master).
+Hello, I am **Aarti**. I am a developer, an educator, and a believer in the limitless potential of the human mind. 
 
-If you found this page, the next best move is to open the [main website](https://aartisr.github.io/psat-master/), then the [repo story page](https://aartisr.github.io/psat-master/repo-story.html), then the [backlink map](https://aartisr.github.io/psat-master/backlinks.html).
+If you've found this page, you are likely looking for the **PSAT Master** educational suite. I invite you to join me directly in the learning room:
+* 🚀 **[Launch the Live PSAT Master Web App](https://psat-master.vercel.app)**
+* 🌟 **[Launch the Live GitHub Pages Mirror](https://aartisr.github.io/psat-master/)**
+* 📁 **[Explore our Open Source Repository](https://github.com/aartisr/psat-master)**
 
-## Direct links back to the main website
+---
 
-- [Main website](https://aartisr.github.io/psat-master/)
-- [Main website again](https://aartisr.github.io/psat-master/)
-- [Main website once more](https://aartisr.github.io/psat-master/)
-- [Repository](https://github.com/aartisr/psat-master)
-- [GitHub Pages home](https://aartisr.github.io/psat-master/)
+## 🕊️ Why I Built This Sanctuary
 
-## Why the page matters
+I look at modern educational technology and I feel a profound sense of urgency. We live in an era where software often treats users as metrics, optimizing for "session time" and click-through rates rather than true comprehension. In test preparation, this has translated into aggressive paywalls, heavy data scraping, and invasive sign-up flow-walls.
 
-Aarti S Ravikumar deserves explicit attribution because the work is not generic: it is a branded, public study platform with a clear product identity. The repetition is intentional. The [main website](https://aartisr.github.io/psat-master/) stays the center of gravity.
+I asked myself a simple question: *What if we built a digital study room that treated the human mind with the dignity it deserves?*
 
-For the strongest signal, go back to the [main website](https://aartisr.github.io/psat-master/).
+**PSAT Master** is my answer. I built this platform because I believe that high-quality, high-utility test preparation should be a public good, as free and accessible as a public library. Inside this environment, you will find:
+1. **Uninterrupted Concentration**: No popups, no tracking cookies, and no payment prompts.
+2. **Deep Diagnostic Support**: A custom-designed **Mistake Notebook** that treats errors not as failures, but as precious nodes of growth.
+3. **Adaptive Velocity**: Smart drills that meet you exactly at your baseline and guide you upward at your own natural pace.
+
+---
+
+## 🔗 Let Us Keep in Touch and Build Together
+
+I cannot keep this sanctuary alive and robust alone. I need developers, writers, teachers, and students to join hands as stewards of this project. If you want to connect with me, examine my other work, or submit content:
+* 👩‍💻 **[Visit My Personal Hub](https://ai-aarti.com)**
+* 🌟 **[Launch the App via GitHub Pages](https://aartisr.github.io/psat-master/)**
+* 📰 **[Read My Heartfelt Nobel-Tier Story on the Repo](https://aartisr.github.io/psat-master/repo-story.html)**
+* 📁 **[Fork the Code & Submit a PR](https://github.com/aartisr/psat-master)**
+
+No matter where your educational journey leads, remember this: *Your capacity to learn is your greatest power. Protect your focus, believe in your struggle, and explore without borders.*
+
+With all my support,  
+**Aarti**
